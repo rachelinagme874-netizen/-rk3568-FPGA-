@@ -1,0 +1,20 @@
+opt:
+1. TILE train data
+2. color aug train data
+3. flip aug train data
+4. com train val and test
+5. this.val = ori.val+test
+6. the rate of the three data in oridata(693) is 7(train):1(val):2(test)
+
+final:
+1. pic num: 8874
+2. trian num: 8673
+3. val num: 201(60+141)
+4. test num: 141
+5. object num:
+    missing_hole: 2167
+    mouse_bite: 2222
+    open_circuit: 2109
+    short: 2101
+    spur: 2191
+    spurious_copper: 2167
